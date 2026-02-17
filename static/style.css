@@ -1,0 +1,201 @@
+/* ==== GLOBAL ==== */
+body {
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    margin: 0;
+    padding: 0;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ==== CONTAINER BOX ==== */
+.container {
+    background: #ffffff;
+    width: 90%;
+    max-width: 600px;
+    margin-top: 60px;
+    padding: 35px 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==== HEADINGS ==== */
+h1, h2, h3 {
+    color: #2a2a72;
+    margin-bottom: 15px;
+}
+
+/* ==== LINKS ==== */
+a {
+    color: #2a2a72;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    color: #0044ff;
+}
+
+/* ==== BUTTONS ==== */
+button {
+    background: linear-gradient(90deg, #1e90ff, #00bfff);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+    background: linear-gradient(90deg, #00bfff, #1e90ff);
+}
+
+/* ==== FORM INPUTS ==== */
+input[type="text"],
+input[type="password"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+    background-color: #fafafa;
+    transition: border 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #1e90ff;
+    outline: none;
+}
+
+/* ==== TABLE STYLES ==== */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 15px;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: center;
+}
+
+th {
+    background: linear-gradient(90deg, #0044ff, #00bfff);
+    color: white;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background: #f2f8ff;
+}
+
+/* ==== ALERTS ==== */
+p[style*="color:red"] {
+    background: #ffe5e5;
+    color: #b00020;
+    border: 1px solid #ffb3b3;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+p[style*="color:green"] {
+    background: #e6ffe6;
+    color: #006600;
+    border: 1px solid #a2f3a2;
+    padding: 10px;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+/* ==== DASHBOARD TAGS ==== */
+.admin {
+    background: linear-gradient(135deg, #ff5f6d, #ffc371);
+}
+
+.teacher {
+    background: linear-gradient(135deg, #43e97b, #38f9d7);
+}
+
+.student {
+    background: linear-gradient(135deg, #a18cd1, #fbc2eb);
+}
+
+.dashboard-box {
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    margin: 20px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* ==== NAVIGATION ==== */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    display: inline-block;
+    margin: 6px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #1e90ff, #00bfff);
+    color: white;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #00bfff, #1e90ff);
+}
+
+/* ==== FOOTER ==== */
+footer {
+    margin-top: auto;
+    padding: 15px;
+    color: white;
+    text-align: center;
+    font-size: 14px;
+    background: rgba(0,0,0,0.2);
+    width: 100%;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        padding: 25px;
+    }
+    table {
+        font-size: 14px;
+    }
+    button {
+        font-size: 15px;
+    }
+}

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard-box student">
+            <h2>📘 My Results - {{ username }}</h2>
+        </div>
+
+        <nav>
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </nav>
+
+        {% if results %}
+            <table>
+                <tr><th>Subject</th><th>Score</th><th>Uploaded By</th></tr>
+                {% for row in results %}
+                <tr>
+                    <td>{{ row[0] }}</td>
+                    <td>{{ row[1] }}</td>
+                    <td>{{ row[2] }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        {% else %}
+            <p>No results found yet.</p>
+        {% endif %}
+    </div>
+    <footer>© 2025 School Portal</footer>
+</body>
+</html>

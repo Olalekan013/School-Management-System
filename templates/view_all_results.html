@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Results (Admin)</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard-box admin">
+            <h2>📋 All Results</h2>
+        </div>
+
+        <nav>
+            <a href="{{ url_for('admin_dashboard') }}">← Back to Dashboard</a>
+        </nav>
+
+        {% if results %}
+            <table>
+                <tr><th>ID</th><th>Student</th><th>Subject</th><th>Score</th><th>Uploaded By</th></tr>
+                {% for result in results %}
+                <tr>
+                    <td>{{ result[0] }}</td>
+                    <td>{{ result[1] }}</td>
+                    <td>{{ result[2] }}</td>
+                    <td>{{ result[3] }}</td>
+                    <td>{{ result[4] }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        {% else %}
+            <p>No results available yet.</p>
+        {% endif %}
+    </div>
+    <footer>© 2025 School Portal</footer>
+</body>
+</html>

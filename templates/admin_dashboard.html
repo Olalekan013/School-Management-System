@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard-box admin">
+            <h2>👑 Welcome, Admin {{ username }}</h2>
+        </div>
+
+        <nav>
+            <a href="{{ url_for('view_all_results') }}">View All Results</a>
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </nav>
+
+        <h3>All Users</h3>
+        <table>
+            <tr><th>ID</th><th>Username</th><th>Role</th><th>Action</th></tr>
+            {% for user in users %}
+            <tr>
+                <td>{{ user[0] }}</td>
+                <td>{{ user[1] }}</td>
+                <td>{{ user[2] }}</td>
+                <td><a href="{{ url_for('delete_user', user_id=user[0]) }}">Delete</a></td>
+            </tr>
+            {% endfor %}
+        </table>
+    </div>
+    <footer>© 2025 School Portal</footer>
+</body>
+</html>

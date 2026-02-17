@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Upload Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h2>📤 Upload Result</h2>
+        {% if success %}
+            <p style="color:green;">{{ success }}</p>
+        {% endif %}
+        <form method="POST">
+            <label>Student Username:</label><br>
+            <input type="text" name="student_name" required><br>
+
+            <label>Subject:</label><br>
+            <input type="text" name="subject" required><br>
+
+            <label>Score:</label><br>
+            <input type="number" name="score" required><br>
+
+            <button type="submit">Upload</button>
+        </form>
+        <br>
+        <a href="{{ url_for('teacher_dashboard') }}">← Back to Dashboard</a>
+    </div>
+    <footer>© 2025 School Portal</footer>
+</body>
+</html>

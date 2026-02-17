@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teacher Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="dashboard-box teacher">
+            <h2>👩🏽‍🏫 Welcome, {{ username }} (Teacher)</h2>
+        </div>
+
+        <nav>
+            <a href="{{ url_for('upload_result') }}">Upload Student Result</a>
+            <a href="{{ url_for('logout') }}">Logout</a>
+        </nav>
+    </div>
+    <footer>© 2025 School Portal</footer>
+</body>
+</html>
